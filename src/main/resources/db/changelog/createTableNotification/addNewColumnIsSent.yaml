@@ -1,0 +1,9 @@
+databaseChangeLog:
+  - changeSet:
+      id: create-notification-table
+      author: Ilya Ershov
+      changes:
+            columns:
+              - column:
+                  name: is_sent
+                  type: boolean;
